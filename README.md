@@ -1,7 +1,5 @@
 # Meshtastic CodeRabbit Config
 
-[![Fiscal Contributors](https://opencollective.com/meshtastic/tiers/badge.svg?label=Fiscal%20Contributors&color=deeppink)](https://opencollective.com/meshtastic/)
-
 ## Overview
 
 This repo holds the org-wide [CodeRabbit](https://coderabbit.ai) review config for Meshtastic. CodeRabbit reads the `.coderabbit.yaml` here for every repo in the org that does not have its own ([central configuration](https://docs.coderabbit.ai/configuration/central)).
