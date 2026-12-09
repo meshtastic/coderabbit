@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+tone_instructions: "Be terse. State the defect and the fix. No praise, no pleasantries, no summaries of what the code already says."
+reviews:
+  review_status: false
+  review_info: false
+  sequence_diagrams: false
+  related_prs: false
+  related_issues: false
+  suggested_labels: false
+  suggested_reviewers: false
+  estimate_code_review_effort: false
+  in_progress_fortune: false
+  enable_prompt_for_ai_agents: false
+  auto_review:
+    ignore_usernames: ["renovate", "renovate[bot]", "dependabot[bot]", "github-actions[bot]"]
+  finishing_touches:
+    unit_tests:
+      enabled: false
+  pre_merge_checks:
+    docstrings:
+      mode: "off"
+    title:
+      mode: "off"
+    description:
+      mode: "off"
+  path_instructions:
+    - path: "**"
+      instructions: >-
+        Report problems only. Every comment must name a concrete defect with evidence in the diff.
+        No praise, no style preferences, no speculative design feedback.
+chat:
+  auto_reply: false
+  art: false
